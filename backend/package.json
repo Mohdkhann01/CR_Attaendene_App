@@ -1,0 +1,5 @@
+{
+  "name":"cr-attendance-pro","version":"3.0.0","main":"server.js",
+  "scripts":{"dev":"node --watch server.js","start":"node server.js","seed":"node seed.js"},
+  "dependencies":{"bcryptjs":"^3.0.2","cors":"^2.8.5","dotenv":"^17.2.1","express":"^5.1.0","jsonwebtoken":"^9.0.2","mongoose":"^9.8.1","multer":"^2.0.2","xlsx":"^0.18.5"}
+}
